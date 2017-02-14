@@ -8,7 +8,7 @@ Our target platform is a 16:9 laptop screen, with a mouse. We want the entire ga
 
 ## Target User:
 
-Our target user is kids old enough to read, but young enough they will still enjoy a simple game. Ideal ages 7=12. 
+Our target user is kids old enough to read, but young enough they will still enjoy a simple game. Ideal ages 7-12. 
 
 ### Persona:
 "I am Steven Parker, I am 10 years old. I am a fifth grader this year. I like video games. My dad told me about battleship, but I don't know what it is, or how to play it. I like games that are easy but fun to play."
