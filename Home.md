@@ -21,11 +21,12 @@ From this persona we want to include:
 
 ##Design Paper Prototypes: 
 
-####Overall designs: http://imgur.com/a/A3F69
+####Final design: http://imgur.com/a/CIru9
 
 ####Shortlisted designs: http://imgur.com/a/f0G9I
 
-####Final design: http://imgur.com/a/CIru9
+####Overall designs: http://imgur.com/a/A3F69
+
 
 
 
