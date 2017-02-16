@@ -19,6 +19,11 @@ From this persona we want to include:
 * A clean and simple design, without too many confusing buttons, pictures or words
 
 
+##Design Paper Prototypes: 
+
+http://imgur.com/a/A3F69
+
+
 
 
 
