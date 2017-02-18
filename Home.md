@@ -21,7 +21,7 @@ From this persona we want to include:
 
 ##Design Paper Prototypes: 
 
-####Final design: http://imgur.com/a/CIru9
+####Final design: http://imgur.com/a/XaC8G
 
 ####Shortlisted designs: http://imgur.com/a/f0G9I
 
